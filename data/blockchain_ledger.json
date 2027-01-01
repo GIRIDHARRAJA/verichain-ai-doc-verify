@@ -1,0 +1,12 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2027-01-01T08:53:45.485862+00:00",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "data": {
+      "type": "GENESIS",
+      "message": "AI Multi-Document Verification Ledger Initialized"
+    },
+    "block_hash": "07b2585f3fc92330ae2b637d2bc8ed41df1ad410b84c23fcb8e7dcbe0ba825c4"
+  }
+]
